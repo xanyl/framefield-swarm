@@ -43,4 +43,5 @@ with tempfile.TemporaryDirectory() as tmp:
         for hour in [9,18]:
             t=datetime(2027,month,5,hour,tzinfo=app.ZoneInfo("America/New_York"))
             assert t.astimezone(timezone.utc).hour==hour-offset
+    db.close()
     print("PASS: real captioned render; approval denial and acceptance; two seasonal offsets; three simulated platform submissions; no repeat after partial failure.")
