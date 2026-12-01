@@ -1,0 +1,3 @@
+-r ../skills/swarm/requirements.txt
+boto3>=1.34
+tzdata>=2024.1

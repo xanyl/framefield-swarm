@@ -1,0 +1,20 @@
+{
+  "project": "../examples/radio-check/project.json",
+  "script": "../examples/radio-check/script.txt",
+  "date": "YYYY-MM-DD",
+  "time": "09:00",
+  "title": "Radio Check",
+  "made_for_kids": false,
+  "ai_generated": true,
+  "organization": "YOUR_BUFFER_ORGANIZATION_ID",
+  "channels": {
+    "instagram": "YOUR_INSTAGRAM_CHANNEL_ID",
+    "youtube": "YOUR_YOUTUBE_CHANNEL_ID",
+    "tiktok": "YOUR_TIKTOK_CHANNEL_ID"
+  },
+  "copy": {
+    "instagram": "Two voices on the night frequency. Radio Check, an animated short.",
+    "youtube": "A shortwave operator waits for an answer. An original animated short.",
+    "tiktok": "A familiar voice on the other end of the radio."
+  }
+}

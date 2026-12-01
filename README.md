@@ -90,6 +90,10 @@ Each voice gets a stable preset. Each line can specify emotion, pace and a pause
 
 To replay creative choices, pass `--storyboard my-first-film/storyboard.json` with the matching audio and timing files. For character lip sync, run Rhubarb on the clean voice before adding music. Radio Check includes generated mouth poses. After regenerating its voice and timings, run `python examples/radio-check/prepare.py --rhubarb /path/to/rhubarb` to rebuild those poses, the SRT, and the shot timings.
 
+## Windows publishing station
+
+Choose an episode, review the final render, then approve it for Instagram Professional, YouTube Shorts and TikTok. The Windows worker queues one approved episode per 9 AM or 6 PM Eastern slot and tracks the three receipts separately. [Windows setup and approval guide](station/WINDOWS.md)
+
 ## License
 
 The original project code, example artwork, scripts, soundtracks, and rendered samples are available under the [MIT license](LICENSE). Model weights and optional tools follow their upstream licenses. Dependencies and model weights are distributed by their respective projects.

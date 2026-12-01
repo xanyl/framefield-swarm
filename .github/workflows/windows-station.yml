@@ -1,0 +1,29 @@
+name: Windows station smoke test
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  station:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install FFmpeg
+        shell: pwsh
+        run: |
+          if (-not (Get-Command ffmpeg -ErrorAction SilentlyContinue)) {
+            choco install ffmpeg -y --no-progress
+          }
+          ffmpeg -version
+      - name: Exercise the approval gate and three simulated destinations
+        shell: pwsh
+        run: |
+          python -m venv .venv
+          .\.venv\Scripts\python.exe -m pip install -r station\requirements.txt
+          .\.venv\Scripts\python.exe station\test_station.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          .\station\register.ps1
+          Get-ScheduledTask -TaskName 'Framefield approved episodes'

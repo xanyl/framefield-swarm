@@ -7,3 +7,6 @@ __pycache__/
 .claude/skills/swarm/
 .gemini/commands/swarm.toml
 .framefield/
+
+station-data/
+station/episode.json

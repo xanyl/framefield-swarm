@@ -14,3 +14,5 @@ A request such as `/swarm Make a short about a moth finding a light` asks for an
 4. Run `python3 scripts/swarm.py pipeline /path/to/project.json --output /path/to/film.mp4 --jobs 3`. Inspect the generated proof image at a readable size. Play or sample audio and review captions at shot boundaries. Correct rendering, timing or layout issues in their source and repeat. Return the movie, editable project, and SRT for captioned projects. Publish externally when the user requests publication.
 
 For repeatable terminal jobs, the bundled `scripts/automate.py` runs a brief through a director, shot workers and the local pipeline. The installed skill can also build bespoke scenes directly from the instructions above.
+
+For the Windows station, prepare only the episode the owner selects. Use the station guide in the checkout at station/WINDOWS.md to prepare a review for 09:00 or 18:00 America/New_York. Give the owner the movie, review details and episode ID. The owner watches the final video and runs the interactive approval. Keep that approval step outside creative agents and scheduled jobs.
