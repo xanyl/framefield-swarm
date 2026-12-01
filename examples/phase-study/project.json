@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "scenes": [
+    {
+      "file": "cycle.py",
+      "duration": 3
+    },
+    {
+      "file": "drift.py",
+      "duration": 3
+    },
+    {
+      "file": "lock.py",
+      "duration": 3
+    }
+  ],
+  "audio": "score.wav"
+}

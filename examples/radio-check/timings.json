@@ -1,0 +1,30 @@
+{
+  "sample_rate": 24000,
+  "duration": 7.554166666666666,
+  "lines": [
+    {
+      "speaker": "Beacon",
+      "preset": "Serena",
+      "text": "Relay, do you read me?",
+      "direction": "Close-mic, intimate radio operator. Natural conversational English. Call quietly with restrained concern. Lift the question at the end.",
+      "start": 0.35,
+      "end": 2.13325
+    },
+    {
+      "speaker": "Relay",
+      "preset": "Ryan",
+      "text": "Loud and clear.",
+      "direction": "A familiar, steady voice over a night radio link. Natural conversational English. Answer warmly and matter-of-factly, reassuring an old friend.",
+      "start": 2.65325,
+      "end": 5.569292
+    },
+    {
+      "speaker": "Beacon",
+      "preset": "Serena",
+      "text": "There you are.",
+      "direction": "Close-mic, intimate radio operator. Natural conversational English. Release the tension. Say it softly, with audible relief and a little smile.",
+      "start": 5.989292,
+      "end": 6.654167
+    }
+  ]
+}

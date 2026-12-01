@@ -1,0 +1,6 @@
+{
+  "voices": {
+    "Beacon": {"preset": "Serena", "language": "English", "direction": "Close-mic, intimate radio operator. Natural conversational English."},
+    "Relay": {"preset": "Ryan", "language": "English", "direction": "A familiar, steady voice over a night radio link. Natural conversational English."}
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Swarm"
+  short_description: "Direct, render, and check an animated short locally"
+  default_prompt: "Use $swarm to turn my brief into a finished animated short with sound."

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "width": 720,
+  "height": 1280,
+  "fps": 24,
+  "scenes": [
+    {
+      "file": "arrival.py",
+      "duration": 3
+    },
+    {
+      "file": "pull.py",
+      "duration": 3
+    },
+    {
+      "file": "afterglow.py",
+      "duration": 3
+    }
+  ],
+  "audio": "score.wav"
+}

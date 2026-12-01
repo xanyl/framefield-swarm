@@ -1,0 +1,26 @@
+name: Render smoke test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  portrait:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install open-source renderer
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install -r skills/swarm/requirements.txt
+      - name: Install the skill twice and render the captioned sample
+        run: |
+          python install.py --project .
+          python install.py --project .
+          python .agents/skills/swarm/scripts/swarm.py doctor
+          python .agents/skills/swarm/scripts/swarm.py /swarm examples/radio-check/project.json -o /tmp/radio-check.mp4 --jobs 2
+          python .agents/skills/swarm/scripts/swarm.py check /tmp/radio-check.mp4
+          python .agents/skills/swarm/scripts/automate.py --script examples/radio-check/script.txt --out /tmp/script-film
